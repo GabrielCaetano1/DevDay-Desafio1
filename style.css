@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #50b5cc;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8rem;
+    border-radius: 3rem;
+    background: rgba(0, 0, 0, 1.5) url('./assets/v1015-101a.jpg') no-repeat center center;
+    background-size: cover;
+    box-shadow: 10px 5px 25px black;
+}
